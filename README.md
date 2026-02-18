@@ -62,3 +62,5 @@ check their papers, emails, and other important documents.
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](http://creativecommons.org/publicdomain/zero/1.0/)
+
+- [ToolArks](https://toolarks.com) - Privacy-first, browser-based developer utilities (JSON, Hash, Image, etc.) in 31 languages.
